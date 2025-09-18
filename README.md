@@ -1,0 +1,1 @@
+This catalog details artifacts related to the ancient Xiongnu nomadic empire, focusing on items discovered in Mongolia and surrounding regions. It includes descriptions of pottery, weaponry, ornaments, and other archaeological finds that shed light on Xiongnu culture, technology, and daily life.
